@@ -67,7 +67,7 @@ Un bloc orientable avec un écran dédié, aussi décliné en **distributeur de 
 - **Présentoirs** : étagères, gondoles et portants se raccordent quand ils sont côte à côte. Portant de 1,5 bloc (vêtements de profil sur des cintres), étal à paniers réservé à ce qui se mange (fruits en volume), frigo de 2 blocs dont on ouvre la porte d'un clic avant de prendre l'article visé.
 - **Encaissement** : le caissier scanne le client le plus proche ou ajoute des montants à la main. Sans caissier, le client clique lui-même sur la caisse (libre-service).
 - **Caisse avec TPE intégré** : le client paie par carte directement sur la caisse, sans TPE à relier (accroupi = écran de caisse). L'écran affiche le prix, puis « Accepté » ou « Refusé ».
-- **Option « Boîte de nuit »** (avec CinemaTV) : dans les réglages de la caisse, active la carte du bar et la saisie des prix des verres et bouteilles ; le barman de CinemaTV sert à ces prix.
+- **Option « Boîte de nuit »** (avec Multimédia and More) : dans les réglages de la caisse, active la carte du bar et la saisie des prix des verres et bouteilles ; le barman de Multimédia and More sert à ces prix.
 - **TPE** : paiement par carte avec le code. **Monnayeur** : paiement en espèces, la monnaie est rendue. Les deux se relient tout seuls à la caisse la plus proche (10 blocs) et affichent le montant en direct.
 - **Portique antivol** : on passe entre les deux poteaux. S'il reste un article étiqueté non payé, l'alarme sonne, les voyants clignotent en rouge et les employés sont prévenus.
 - **Étagères** : étagère en bois (2 niveaux), gondole de supermarché (3 niveaux), rayonnage mural (3 niveaux) et portant à vêtements (chaussures en bas, vêtements suspendus). Le gérant ou un employé remplit une case en cliquant avec les articles en main (jusqu'à 512). Le prix se règle avec l'étiqueteuse. Le rayon se remplit à l'écran selon le stock et se vide quand il en reste peu. Le prix est écrit sur la réglette, et une fiche (nom, prix, stock) s'affiche quand on vise la case. Le client prend 1 article par clic (8 accroupi), déjà étiqueté.
@@ -110,7 +110,7 @@ Un serveur Forge demande des clients Forge, un serveur Fabric des clients Fabric
 | `/solde` | Affiche le solde du compte et l'argent liquide porté. |
 | `/virement <joueur> <montant>` | Virement vers un joueur connecté (ex : `/virement Steve 25.50`). |
 
-> **Avec MinePhone installé**, `/solde` et `/virement` sont désactivées : les joueurs gèrent leur argent depuis le téléphone. Les commandes administrateur ci-dessous restent disponibles.
+> **Avec Multimédia and More installé**, `/solde` et `/virement` sont désactivées : les joueurs gèrent leur argent depuis le téléphone. Les commandes administrateur ci-dessous restent disponibles.
 
 #### Administrateurs (permission 2)
 
@@ -193,22 +193,21 @@ La Papeterie est une suite de mods développée par **Bready**, en collaboration
 |---|---|---|
 | [La Papeterie - ArchitectureCraft](https://github.com/Bready214/LaPapeterie-ArchitectureCraft) | Bready | Portage 1.20.1 d'ArchitectureCraft : toits, colonnes, arches, fenêtres, escaliers… |
 | [La Papeterie - Casino](https://github.com/Bready214/LaPapeterie-Casino) | Bready | Jetons de casino et caisse de change pour MineVegas Casino. |
-| [La Papeterie - CinemaTV](https://github.com/Bready214/LaPapeterie-CinemaTV) | Bready | Écrans de cinéma et télévisions avec un OS intégré et un navigateur web. |
+| [La Papeterie - Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | Bready | Téléphones, ordinateurs, télévisions et écrans de cinéma avec un vrai navigateur (ex-Multimédia and More et Multimédia and More). |
 | [La Papeterie - ColonyLife](https://github.com/Bready214/LaPapeterie-ColonyLife) | Bready | Citoyens MineColonies vivants : discussions par IA, mémoire, affinité. |
 | [La Papeterie - EarthHudFix](https://github.com/Bready214/LaPapeterie-EarthHudFix) | Bready | Masque les lignes de debug d'Earth Platform quand l'écran F3 est fermé. |
-| [La Papeterie - Économie](https://github.com/Yahiito/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
+| [La Papeterie - Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | Yahiito | Euros, comptes bancaires, cartes bancaires avec code, distributeurs. |
 | [La Papeterie - Electricity](https://github.com/Bready214/LaPapeterie-Electricity) | Bready | Électricité réaliste : volts, ampères, câbles, générateurs, batteries et machines. |
-| [La Papeterie - EssentialsX](https://github.com/Yahiito/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
+| [La Papeterie - EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | Yahiito | Commandes essentielles (téléportation, admin, chat, modération) avec rôles et permissions. |
 | [La Papeterie - FlenixRoads](https://github.com/Bready214/LaPapeterie-FlenixRoads) | Bready | Portage 1.20.1 de FlenixRoads : routes à hauteur variable, peintures au sol, trottoirs. |
 | [La Papeterie - MalisisDoors](https://github.com/Bready214/LaPapeterie-MalisisDoors) | Bready | Portage 1.20.1 de MalisisDoors : portes animées et coulissantes, rideaux, digicode… |
-| [La Papeterie - MinePhone](https://github.com/Bready214/LaPapeterie-MinePhone) | Bready | Téléphones fonctionnels : carte SIM, appels, messages, photos, store d'applications, MineChats. |
-| [La Papeterie - MTR](https://github.com/Yahiito/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
-| [La Papeterie - NoCraft](https://github.com/Yahiito/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
+| [La Papeterie - MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | Yahiito | Addon Minecraft Transit Railway : rails tout droit et rapides, styles de voie, rames, écrans et annonces de gare. |
+| [La Papeterie - NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | Yahiito | Désactivation des recettes de craft en jeu, par recette ou par mod. |
 | [La Papeterie - PersoManager](https://github.com/Bready214/LaPapeterie-PersoManager) | Bready | Création et personnalisation du personnage (taille, carrure, tête, couleur, nom RP). |
-| [La Papeterie - Qualité](https://github.com/Yahiito/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
-| [La Papeterie - Temps](https://github.com/Yahiito/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
-| [La Papeterie - Véhicules](https://github.com/Yahiito/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
-| [La Papeterie - WorldGuard](https://github.com/Yahiito/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
+| [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite) | Yahiito | Un seul écran pour choisir la qualité des textures de chaque mod, de 16x16 à 512x512. |
+| [La Papeterie - Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | Yahiito | Durée des journées réglable, soleil qui se couche plus tard l'été, calendrier du monde commun aux mods. |
+| [La Papeterie - Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | Yahiito | Addon Immersive Vehicles : stations-service, radars, avis de contravention, cartes grises. |
+| [La Papeterie - WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | Yahiito | Régions protégées avec flags, membres et règles pour chaque mod installé. |
 
 ## 📄 Crédits et licence
 
